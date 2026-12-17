@@ -1,0 +1,3 @@
+"use client";
+import {useEffect} from "react";
+export default function ErrorPage({error,reset}:{error:Error&{digest?:string};reset:()=>void}){useEffect(()=>{console.error("Application page error",error)},[error]);return <main className="grid min-h-screen place-items-center px-6 text-center"><div><p className="text-sm font-semibold text-red-600">Something went wrong</p><h1 className="mt-2 text-3xl font-bold">We couldn’t load this page</h1><p className="mt-3 text-slate-500">Please try again. Your saved work is unchanged.</p><button onClick={()=>reset()} className="mt-6 rounded-xl bg-brand px-5 py-3 font-semibold text-white">Try again</button></div></main>}

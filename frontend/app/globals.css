@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #64748b; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: Arial, Helvetica, sans-serif; }
+.dark body { --bg: #0b1120; --card: #111827; --text: #f8fafc; --muted: #94a3b8; }
+.dark .bg-white { background-color: #111827; }
+.dark .border-slate-200 { border-color: #263449; }
+.dark .border-slate-300 { border-color: #34445e; }
+.dark .text-slate-500, .dark .text-slate-600 { color: #a8b4c7; }
+.dark .text-slate-400 { color: #8190a7; }
+.dark .bg-slate-100 { background-color: #1e293b; }
+.dark input { color: #f8fafc; }
+input { outline: none; }
+button, a, input, select, textarea { transition: box-shadow .15s ease, border-color .15s ease, transform .15s ease; }
+:focus-visible { outline: 3px solid #818cf8; outline-offset: 2px; }
